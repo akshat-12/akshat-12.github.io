@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Akshat Sinha</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Akshat Sinha</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="quiz.html">Quizzing</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <p class="eyebrow">Work</p>
+      <h1>Projects</h1>
+      <!-- <p class="lead">Research and systems work, with the papers and code behind each project.</p> -->
+    </div>
+
+    <div class="project-list">
+      <article class="card project">
+        <h3>BMQ: predicting multicast latency in mesh NoCs</h3>
+        <p>Cache coherence turns one write into a multicast, and in gem5's Garnet the source interface sends the copies out one at a time, so that interface, not the network, sets the latency. Existing models either assume parallel injection or ignore multicast. BMQ models the multicast as a batch in a bursty queue plus link waits, and predicts completion latency within 6.4% of gem5/Garnet on a 4×4 mesh, against 24.5% and 34.3% for the two published baselines.</p>
+        <div class="tags"><span class="tag">Queueing theory</span><span class="tag">NoC</span><span class="tag">gem5</span><span class="tag">Python</span></div>
+        <div class="project-links"><a class="btn small" href="assets/bmq-paper.pdf" target="_blank" rel="noopener">Paper ↗</a><a class="btn small" href="https://github.com/akshat-12/bmq-repo" target="_blank" rel="noopener">Code ↗</a></div>
+      </article>
+      <article class="card project">
+        <h3>coro-defense: stopping control-flow hijacks in C++20 coroutines</h3>
+        <p>A coroutine's resume and destroy pointers live in a writable heap frame and are called through compiler-generated indirect calls that forward-edge CFI and Intel CET do not check. I built a five-attack testbench reproducing this hijack, then two LLVM-pass defenses: a coroutine-aware CFI with a read-only dispatch table, and a whole-frame shadow stack protected with Intel MPK. The CFI neutralizes four of the five attacks at 8–18% instruction overhead; the shadow stack stops all five, including the data-only one, at up to about 4× overhead.</p>
+        <div class="tags"><span class="tag">C++20</span><span class="tag">LLVM</span><span class="tag">Security</span><span class="tag">CFI</span></div>
+        <div class="project-links"><a class="btn small" href="assets/coro-defense-report.pdf" target="_blank" rel="noopener">Report ↗</a><a class="btn small" href="https://github.com/akshat-12/coro-defense" target="_blank" rel="noopener">Code ↗</a></div>
+      </article>
+      <article class="card project">
+        <h3>B.Tech Project: write-efficient algorithms for phase change memory</h3>
+        <p>Phase change memory (PCM) is a promising DRAM alternative, but its writes are slow and energy-hungry and its cells wear out. Encryption makes it worse: it flips about half the bits of a block on every write. I built entropy-based compression schemes, including pattern, word-level and ultra-low-entropy variants, that cut bit flips by shrinking blocks before they are written, and evaluated them in the NVMain simulator. Supervised by Dr. Hemangee K. Kapoor at IIT Guwahati.</p>
+        <div class="tags"><span class="tag">NVM</span><span class="tag">Compression</span><span class="tag">Computer architecture</span><span class="tag">NVMain</span></div>
+        <div class="project-links"><a class="btn small" href="assets/btp-report.pdf" target="_blank" rel="noopener">Thesis ↗</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer>© <script>document.write(new Date().getFullYear())</script> Akshat Sinha</footer>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV · Akshat Sinha</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Akshat Sinha</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="quiz.html">Quizzing</a></li>
+        <li><a href="cv.html" aria-current="page">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head cv-head">
+      <div>
+        <p class="eyebrow">Curriculum vitae</p>
+        <h1>CV</h1>
+        <p class="lead">Education, experience, projects and more.</p>
+      </div>
+      <a class="btn primary" href="assets/cv.pdf" download>Download PDF ↓</a>
+    </div>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="when">Aug 2026 – present</div>
+        <div>
+          <h3>M.Tech (Research), Computer Science and Automation</h3>
+          <div class="where">Indian Institute of Science, Bengaluru</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2019 – 2023</div>
+        <div>
+          <h3>B.Tech, Computer Science and Engineering</h3>
+          <div class="where">Indian Institute of Technology Guwahati</div><p>CGPA 8.48</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2019</div>
+        <div>
+          <h3>Class XII (CBSE), 96.2%</h3>
+          <div class="where">Indirapuram Public School, Ghaziabad</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2017</div>
+        <div>
+          <h3>Class X (CBSE), CGPA 10.0</h3>
+          <div class="where">Indirapuram Public School, Ghaziabad</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experience</h2>
+      <div class="entry">
+        <div class="when">Jul 2023 – Jul 2026</div>
+        <div>
+          <h3>Member of Technical Staff II</h3>
+          <div class="where">Cohesity, Pune</div><ul><li>Physical Connectors team, Data Protection org: improved the connectors behind Cohesity DataProtect for Linux, Windows, AIX, Solaris, HP-UX and Microsoft Hyper-V.</li><li>Worked on distributed backup and recovery components, covering low-level OS interactions, network communication and fault-tolerant design.</li><li>Stack: C++, Java, Go.</li></ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">May – Jul 2022</div>
+        <div>
+          <h3>SM Team Intern</h3>
+          <div class="where">NVIDIA, Bengaluru</div><ul><li>Added DXR (ray tracing) support to the C++ proto-compiler, so users can run DXR traces on it.</li><li>Worked in C++ and Perl on the proto-compiler codebase.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>coro-defense: defenses for C++20 coroutine frames</h3>
+          <p>Attack testbench plus two LLVM-pass defenses: a coroutine-aware CFI with a read-only dispatch table and an MPK-protected shadow stack. <a href="projects.html">Details and code</a></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>BMQ: bursty multicast latency model for mesh NoCs</h3>
+          <div class="where">IISc, with Om Kumbhare and Swapnil Aggarwal</div><p>Queueing model validated against gem5/Garnet. <a href="projects.html">Details and paper</a></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">Aug 2022 – May 2023</div>
+        <div>
+          <h3>B.Tech Project: write-efficient compression for PCM</h3>
+          <div class="where">Advisor: Dr. Hemangee K. Kapoor</div><ul><li>Devised entropy-based compression algorithms to reduce writes, extending memory life and cutting energy.</li><li>Implemented them in gem5 with NVMain and compared against baselines on Blackscholes to measure write-efficiency and power gains.</li></ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">Mar – Apr 2023</div>
+        <div>
+          <h3>Audio fingerprinting</h3>
+          <div class="where">Course: Computing With Signals</div><p>Recognition prototype using STFT and peak selection to match a snippet against a database.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">Jul – Nov 2021</div>
+        <div>
+          <h3>xv6 operating system</h3>
+          <div class="where">Course: Operating Systems</div><p>Extended the xv6 kernel with round-robin and multi-queue priority scheduling, system calls and file system operations.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">Mar – Apr 2021</div>
+        <div>
+          <h3>BusTub in-memory database</h3>
+          <div class="where">Course: Database Management Systems</div><p>Implemented the storage engine, buffer pool and query executor in C++, with B+-tree and hash indices.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills</h2>
+      <div class="tags skills"><span class="tag">C++</span><span class="tag">C</span><span class="tag">Python</span><span class="tag">Go</span><span class="tag">Java</span><span class="tag">Systems</span><span class="tag">Computer architecture</span><span class="tag">Compilers</span><span class="tag">Machine learning</span></div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Key courses</h2>
+      <p><strong>Systems:</strong> Computer Architecture, Operating Systems, High Performance Computing, Computer Networks, Advanced Compiler, Digital Design.<br>
+      <strong>Theory:</strong> Design and Analysis of Algorithms, Theory of Computation, Hierarchical Memory Algorithms.<br>
+      <strong>Intelligence:</strong> Machine Learning, Deep Learning, Neural Networks for NLP, Reinforcement Learning.<br>
+      <strong>Mathematics:</strong> Probability and Random Processes, Number Theory and Linear Algebra, Optimization.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Exams</h2>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>GATE CS: AIR 166</h3>
+          <div class="where">Top 0.01%</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2019</div>
+        <div>
+          <h3>JEE Advanced: AIR 577</h3>
+          <div class="where">Top 0.05%</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2019</div>
+        <div>
+          <h3>JEE Main: AIR 2607</h3>
+          <div class="where">Top 0.2%</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when"></div>
+        <div>
+          <h3>GRE 327/340, IELTS 8.5</h3>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Activities</h2>
+      <div class="entry">
+        <div class="when"></div>
+        <div>
+          <h3>Quiz Club, IIT Guwahati</h3>
+          <p>Represented the institute's quizzing contingent at Inter-IIT Cultural Meet twice.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when"></div>
+        <div>
+          <h3>iitg.AI</h3>
+          <p>Core team member of the AI society: webinars, workshops, paper-reading events and projects.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2021 – 2022</div>
+        <div>
+          <h3>Internship Coordinator</h3>
+          <div class="where">Centre for Career Development, IIT Guwahati</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2021 – 2022</div>
+        <div>
+          <h3>Events Manager</h3>
+          <div class="where">Cultural Board, IIT Guwahati</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <script>document.write(new Date().getFullYear())</script> Akshat Sinha</footer>
+</body>
+</html>
